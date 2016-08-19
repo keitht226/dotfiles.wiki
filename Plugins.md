@@ -26,11 +26,11 @@ Note: <leader> is defined in the .vimrc file
 * __Vim 7.0 or higher__
 * see vimrc for custom keybinds and configurations
 * must include compiler of choice in PATH
-** On windows: right click "my computer" and select "properties"
-** Click advanced tab and then environment variables button.
-** change user settings NOT system path variable
-** click path entry in the TOP box and click edit
-** scroll to the end and add file path to compiler binary
+    * On windows: right click "my computer" and select "properties"
+    * Click advanced tab and then environment variables button.
+    * change user settings NOT system path variable
+    * click path entry in the TOP box and click edit
+    * scroll to the end and add file path to compiler binary
 
 # Vim-indent-guides
 * __Vim 7.0 or higher__
