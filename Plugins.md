@@ -23,6 +23,7 @@ Note: <leader> is defined in the .vimrc file
 * I: hidden files
 
 # syntastic
+* __Vim 7.0 or higher__
 * see vimrc for custom keybinds and configurations
 * must include compiler of choice in PATH
 ** On windows: right click "my computer" and select "properties"
@@ -32,16 +33,20 @@ Note: <leader> is defined in the .vimrc file
 ** scroll to the end and add file path to compiler binary
 
 # Vim-indent-guides
+* __Vim 7.0 or higher__
 * see vimrc for configuration. <leader>ig to toggle
 
 # conqueterm-vim
+* __Vim 7.0 or higher__
 * see vimrc for macro
 
 # vim-fugitive
+* __Vim 7.0 or higher__
 * :Gcommit, :Gstatus, :Gdiff, :Gmove, :Gremove
 * [ fugitive source](https://github.com/tpope/vim-fugitive) for more details
 * any git command: :Git <command>
 
 # vim-tagbar
+* __Vim 7.0 or higher__
 * F8 to toggle. 
 * must have ctags installed
