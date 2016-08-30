@@ -25,7 +25,8 @@ __I recommend using ctrl [ instead of ESC to go into normal mode__
 | Search backwards for _string_ | ?_string_ |
 | jump to next result | n |
 | jump to previous result | N |
-| Find and Replace all of _stringA_ with _stringB_ | :%s/_stringA_/_stringB_/gc |
+| Find and Replace all of _stringA_ with _stringB_ | :%s/_stringA_/_stringB_/g |
+| Find and Replace all of _stringA_ with _stringB_ and ask for confirmation for each result | :%s/_stringA_/_stringB_/gc |
 | Remove highlight after search | :nohl |
 | Find all occurrences of word under cursor | * |
 
