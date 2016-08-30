@@ -67,6 +67,7 @@ __I recommend using ctrl [ instead of ESC to go into normal mode__
 | Insert blank line underneath current line and enter insert mode | o | 
 | Insert blank line above current line and enter insert mode | O |
 | adjust tab indent of current line | >> or << | can shift entire blocks using visual mode. Use . to repeat. |
+| record commands for repeated use to _key_ | q_key_ _any number of commands to be recorded_ q | use @_key_ to perform recorded commands. |
 
 #Other Notes
 * To open a file from the command line in an existing instance of gvim, use the option --remote-tab-silent. This doesn't play well with multiple instances of gvim however. 
