@@ -24,6 +24,8 @@ __I recommend using _ctrl [_ instead of ESC to go into normal mode__
 | Change Colorscheme | :colorscheme _colorSchemeName_ |
 | List available colorschemes | :colorscheme ctrl d |
 | repeat last command | . |
+| yank (copy) | y | can be combined with many things |
+| paste | p |
 | visual mode | v |
 | visual block mode | V | _lineNu_gg is useful in combination with this|
 | Easy Block Commenting in code | __0__ (to jump to beginning of line) __ctrl v__ move up or down __I__ language specific comment characters __ctrl [__ move cursor anywhere to take effect | of course, comments can be deleted in similar fashion |
@@ -80,8 +82,12 @@ __I recommend using _ctrl [_ instead of ESC to go into normal mode__
 | set marks | m _key_ | only works with a-z, 1-0. Upper case letters are saved between sessions even without saving the file. |
 | jump to line of mark | '_mark_ |
 | jump to line and column of mark | `_mark_ |
+| list all marks | :marks |
+| delete a mark | :delmarks _mark_ |
+| wipe buffer, including all marks | :bw |
 
 
 #Other Notes
 * To open a file from the command line in an existing instance of gvim, use the option --remote-tab-silent. This doesn't play well with multiple instances of gvim however. 
 * To open multiple files in individual tabs from the command line: gvim -p file1 file2 file3 ...
+* Doubling a command often affects the whole line. dd will delete a whole line. yy will copy a whole line. etc. 
