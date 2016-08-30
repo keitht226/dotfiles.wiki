@@ -24,3 +24,11 @@
 | jump to next result | n |
 | jump to previous result | N |
 | Find and Replace all of _stringA_ with _stringB_ | :%s/_stringA_/_stringB_/gc |
+| Remove highlight after search | :nohl |
+| Find all occurrences of word under cursor | * |
+
+#Editing
+| Description | Vim Command |
+| --- | --- |
+| split window horizontally | :split |
+| split window vertically | :vsplit or :vs |
