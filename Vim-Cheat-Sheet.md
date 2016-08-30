@@ -1,4 +1,4 @@
-__I recommend using ctrl [ instead of ESC to go into normal mode__
+__I recommend using _ctrl [_ instead of ESC to go into normal mode__
 
 # Movement
 | Description | Vim Command | Notes |
