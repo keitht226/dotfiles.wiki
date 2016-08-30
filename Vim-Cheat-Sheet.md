@@ -18,6 +18,27 @@ __I recommend using ctrl [ instead of ESC to go into normal mode__
 | jump to declaration of function/variable within current file | gd |
 | return to original position from any jump | ctrl o |
 
+#Editing
+| Description | Vim Command | Notes |
+| --- | --- | --- |
+| Change Colorscheme | :colorscheme _colorSchemeName_ |
+| List available colorschemes | :colorscheme ctrl d |
+| repeat last command | . |
+| visual mode | v |
+| visual block mode | V | _lineNu_gg is useful in combination with this|
+| Easy Block Commenting in code | __0__ (to jump to beginning of line) __ctrl v__ move up or down __I__ language specific comment characters __ctrl [__ |
+| delete and then enter insert mode (change) | c | useful combos: ce c$ c0 ci( ci[ ci{ ci" |
+| inside _char_ | i _char_ | used in combo with d,c,y,etc. yiw is useful for copying word under cursor regardless of position. |
+| Insert at beginning of line | I |
+| Insert at end of line | A |
+| Delete Character under cursor | x | useful with number combos (3x to delete next 3 characters) |
+| Replace | r | keeps you in normal mode after typing the character to replace with |
+| Replace mode | R | like hitting _insert_ in most text editors |
+| Insert blank line underneath current line and enter insert mode | o | 
+| Insert blank line above current line and enter insert mode | O |
+| adjust tab indent of current line | >> or << | can shift entire blocks using visual mode. Use . to repeat. |
+| record commands for repeated use to _key_ | q _key_ _any number of commands to be recorded_ q | use @ _key_ to perform recorded commands. |
+
 #Find/Replace
 | Description | Vim Command | Notes |
 | --- | --- | --- |
@@ -47,27 +68,6 @@ __I recommend using ctrl [ instead of ESC to go into normal mode__
 | quit all tabs/windows/buffers | :qa |
 | list all open buffers | :buffers |
 | switch window focus to buffer number as displayed with :buffers | b# |
-
-#Editing
-| Description | Vim Command | Notes |
-| --- | --- | --- |
-| Change Colorscheme | :colorscheme _colorSchemeName_ |
-| List available colorschemes | :colorscheme ctrl d |
-| repeat last command | . |
-| visual mode | v |
-| visual block mode | V | _lineNu_gg is useful in combination with this|
-| Easy Block Commenting in code | __0__ (to jump to beginning of line) __ctrl v__ move up or down __I__ language specific comment characters __ctrl [__ |
-| delete and then enter insert mode (change) | c | useful combos: ce c$ c0 ci( ci[ ci{ ci" |
-| inside _char_ | i _char_ | used in combo with d,c,y,etc. yiw is useful for copying word under cursor regardless of position. |
-| Insert at beginning of line | I |
-| Insert at end of line | A |
-| Delete Character under cursor | x | useful with number combos (3x to delete next 3 characters) |
-| Replace | r | keeps you in normal mode after typing the character to replace with |
-| Replace mode | R | like hitting _insert_ in most text editors |
-| Insert blank line underneath current line and enter insert mode | o | 
-| Insert blank line above current line and enter insert mode | O |
-| adjust tab indent of current line | >> or << | can shift entire blocks using visual mode. Use . to repeat. |
-| record commands for repeated use to _key_ | q _key_ _any number of commands to be recorded_ q | use @ _key_ to perform recorded commands. |
 
 #Other Notes
 * To open a file from the command line in an existing instance of gvim, use the option --remote-tab-silent. This doesn't play well with multiple instances of gvim however. 
