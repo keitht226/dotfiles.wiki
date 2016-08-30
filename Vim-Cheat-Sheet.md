@@ -27,8 +27,30 @@
 | Remove highlight after search | :nohl |
 | Find all occurrences of word under cursor | * |
 
-#Editing
+#Tabs/Windows/Buffers
 | Description | Vim Command |
 | --- | --- |
 | split window horizontally | :split |
 | split window vertically | :vsplit or :vs |
+| switch window focus | ctrl w _direction_ |
+| toggle window focus between two windows | ctrl w w |
+| make new tabe | :tabe |
+| open _FilePath_ in a new tab | :tabe _FilePath_ |
+| open _FilePath_ in current buffer | :e _FilePath_ |
+| go to next tab | gt |
+| go to previous tab | gT |
+| move tab to position # (starting at 0) | :tabm # |
+| save all tabs/windows/buffers | :wa |
+| quit all tabs/windows/buffers | :qa |
+| list all open buffers | :buffers |
+| switch window focus to buffer number as displayed with :buffers | b# |
+
+#Editing
+| Description | Vim Command |
+| --- | --- |
+| Change Colorscheme | :colorscheme _colorSchemeName_ |
+| List available colorschemes | :colorscheme ctrl d |
+| repeat last command | . |
+| visual mode | v |
+| visual block mode | V |
+| Easy Block Commenting in code | 0 (to jump to beginning of line) ctrl v _move up or down_ I _language specific comment characters_ <esc> |
