@@ -39,7 +39,7 @@ __I recommend using _ctrl [_ instead of ESC to go into normal mode__
 | Insert blank line underneath current line and enter insert mode | o | 
 | Insert blank line above current line and enter insert mode | O |
 | adjust tab indent of current line | >> or << | can shift entire blocks using visual mode. Use . to repeat. |
-| record commands for repeated use to _key_ | q _key_ _any number of commands to be recorded_ q | use @ _key_ to perform recorded commands. |
+| record commands for repeated use to _key_ | q _key_ _any number of commands to be recorded_ q | use @ _key_ to perform recorded commands. To perform the recorded action repeatedly, type a number before @. For example, 10@a will do all the actions I recorded to 'a' ten times. |
 
 #Find/Replace
 | Description | Vim Command | Notes |
