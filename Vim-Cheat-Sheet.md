@@ -15,3 +15,12 @@
 | jump to end of file | G |
 | jump to declaration of function/variable within current file | gd |
 | return to original position from any jump | ctrl o |
+
+#Find/Replace
+| Description | Vim Command |
+| --- | --- |
+| Search forward for _string_ | /_string_ |
+| Search backwards for _string_ | ?_string_ |
+| jump to next result | n |
+| jump to previous result | N |
+| Find and Replace all of _stringA_ with _stringB_ | :%s/_stringA_/_stringB_/gc |
