@@ -1,27 +1,27 @@
 # Movement
-| Description | Vim Command |
-| --- | --- |
-| up,down,left,right | kjhl |
-| jump to the beginning of the next word | w |
-| jump to the beginning of the previous word | b |
-| jump to the next occurrence of _char_ | f _char_ |
-| jump to the previous occurrence of _char_ | F _char_ |
-| page up | ctrl u |
-| page down | ctrl d |
-| jump to end of line | $ |
-| jump to beginning of line | 0 |
-| jump to line _line nu_ | : _line nu_ or gg _line number_ | 
-| jump to begging of file | gg | 
-| jump to end of file | G |
-| jump to declaration of function/variable within current file | gd |
-| return to original position from any jump | ctrl o |
+| Description | Vim Command | Notes |
+| --- | --- | --- |
+| up,down,left,right | kjhl | |
+| jump to the beginning of the next word | w | |
+| jump to the beginning of the previous word | b ||
+| jump to the next occurrence of _char_ | f _char_ ||
+| jump to the previous occurrence of _char_ | F _char_ ||
+| page up | ctrl u ||
+| page down | ctrl d ||
+| jump to end of line | $ ||
+| jump to beginning of line | 0 ||
+| jump to line _line nu_ | : _line nu_ or gg _line number_ | |
+| jump to begging of file | gg | |
+| jump to end of file | G ||
+| jump to declaration of function/variable within current file | gd ||
+| return to original position from any jump | ctrl o ||
 
 #Find/Replace
-| Description | Vim Command |
-| --- | --- |
-| Search forward for _string_ | /_string_ |
-| Search backwards for _string_ | ?_string_ |
-| jump to next result | n |
+| Description | Vim Command | Notes |
+| --- | --- | --- |
+| Search forward for _string_ | /_string_ ||
+| Search backwards for _string_ | ?_string_ ||
+| jump to next result | n ||
 | jump to previous result | N |
 | Find and Replace all of _stringA_ with _stringB_ | :%s/_stringA_/_stringB_/gc |
 | Remove highlight after search | :nohl |
@@ -53,4 +53,5 @@
 | repeat last command | . |
 | visual mode | v |
 | visual block mode | V |
-| Easy Block Commenting in code | 0 (to jump to beginning of line) ctrl v _move up or down_ I _language specific comment characters_ <esc> |
+| Easy Block Commenting in code | __0__ (to jump to beginning of line) __ctrl v__ _move up or down_ __I__ _language specific comment characters_ <esc> |
+| delete and then enter insert mode (change) | c | 
