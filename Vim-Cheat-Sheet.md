@@ -18,7 +18,7 @@ __I recommend using _ctrl [_ instead of ESC to go into normal mode__
 | jump to declaration of function/variable within current file | gd |
 | return to original position from any jump | ctrl o |
 
-#Editing
+# Editing
 | Description | Vim Command | Notes |
 | --- | --- | --- |
 | Change Colorscheme | :colorscheme _colorSchemeName_ |
@@ -41,7 +41,7 @@ __I recommend using _ctrl [_ instead of ESC to go into normal mode__
 | adjust tab indent of current line | >> or << | can shift entire blocks using visual mode. Use . to repeat. |
 | record commands for repeated use to _key_ | q _key_ _any number of commands to be recorded_ q | use @ _key_ to perform recorded commands. To perform the recorded action repeatedly, type a number before @. For example, 10@a will do all the actions I recorded to 'a' ten times. |
 
-#Find/Replace
+# Find/Replace
 | Description | Vim Command | Notes |
 | --- | --- | --- |
 | Search forward for _string_ | /_string_ |
@@ -53,7 +53,7 @@ __I recommend using _ctrl [_ instead of ESC to go into normal mode__
 | Remove highlight after search | :nohl |
 | Find all occurrences of word under cursor | * |
 
-#Tabs/Windows/Buffers
+# Tabs/Windows/Buffers
 | Description | Vim Command | Notes |
 | --- | --- | --- |
 | split window horizontally | :split |
@@ -71,7 +71,7 @@ __I recommend using _ctrl [_ instead of ESC to go into normal mode__
 | list all open buffers | :buffers |
 | switch window focus to buffer number as displayed with :buffers | b# |
 
-#Folding/Marks
+# Folding/Marks
 | Description | Vim Command | Notes |
 | --- | --- | --- |
 | Fold lines | Highlight block to be folded with V, zf |
@@ -87,7 +87,7 @@ __I recommend using _ctrl [_ instead of ESC to go into normal mode__
 | wipe buffer, including all marks | :bw |
 
 
-#Other Notes
+# Other Notes
 * To open a file from the command line in an existing instance of gvim, use the option --remote-tab-silent. This doesn't play well with multiple instances of gvim however. 
 * To open multiple files in individual tabs from the command line: gvim -p file1 file2 file3 ...
 * Doubling a command often affects the whole line. dd will delete a whole line. yy will copy a whole line. etc. 
