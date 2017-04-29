@@ -1,5 +1,11 @@
-Note: <leader> is defined in the .vimrc file
+Note: \<leader> is defined in the .vimrc file
 
+1. [[Pathogen | # Pathogen]]
+2. [[Vim-easymotion | # Vim-easymotion]]
+3. [[Nerdtree | # Nerdtree]]
+4. [[syntastic | # syntastic]]
+5. [[Vim-indent-guides | # Vim-indent-guides]]
+6. [[vim-fugitive | # vim-fugitive]]
 # Pathogen
 * Required to use any plugins
 * __Requires Vim version 7.0__
@@ -35,10 +41,6 @@ Note: <leader> is defined in the .vimrc file
 # Vim-indent-guides
 * __Vim 7.0 or higher__
 * see vimrc for configuration. <leader>ig to toggle
-
-# conqueterm-vim
-* __Vim 7.0 or higher__
-* see vimrc for macro
 
 # vim-fugitive
 * __Vim 7.0 or higher__
