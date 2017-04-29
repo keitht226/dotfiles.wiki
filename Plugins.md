@@ -1,11 +1,12 @@
 Note: \<leader> is defined in the .vimrc file
 
-1. [[Pathogen | # Pathogen]]
-2. [[Vim-easymotion | # Vim-easymotion]]
-3. [[Nerdtree | # Nerdtree]]
-4. [[syntastic | # syntastic]]
-5. [[Vim-indent-guides | # Vim-indent-guides]]
-6. [[vim-fugitive | # vim-fugitive]]
+#### Table of Contents
+[Pathogen](#Pathogen)  
+[Vim-easymotion](#Vim-easymotion)  
+[Nerdtree](#Nerdtree)  
+[syntastic](#syntastic)  
+[Vim-indent-guides](#Vim-indent-guides)  
+[vim-fugitive](#vim-fugitive)  
 # Pathogen
 * Required to use any plugins
 * __Requires Vim version 7.0__
